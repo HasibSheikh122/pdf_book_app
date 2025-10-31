@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeNav"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/pythonNav"
+        android:title="Python"
+        android:icon="@drawable/python1"/>
+    <item
+        android:id="@+id/nodeNav"
+        android:title="Node"
+        android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/djangoNav"
+        android:title="Django"
+        android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/javaNav"
+        android:title="Java"
+        android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/routineNav"
+        android:title="Routine"
+        android:icon="@drawable/baseline_home_24"/>
+
+    <item
+        android:id="@+id/shareNav"
+        android:title="Share This App"
+        android:icon="@drawable/baseline_search_24"/>
+
+    <item
+        android:id="@+id/rateNav"
+        android:title="Rate This App"
+        android:icon="@drawable/baseline_star_rate_24"/>
+</menu>

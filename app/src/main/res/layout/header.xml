@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="300dp">
+
+    <!-- CircleImageView for profile picture -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/circleImageView"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:src="@drawable/has" />
+
+    <!-- User Name TextView -->
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="@font/aladin"
+        android:background="@drawable/box_white"
+        android:padding="10dp"
+        android:text="@string/hasib_sk"
+        android:textColor="#9102A9"
+        android:textSize="30sp"
+        />
+
+    <!-- App and Web Developer TextView -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:background="@drawable/background_bg"
+        android:fontFamily="@font/aladin"
+        android:padding="10dp"
+        android:text="App and Web Developer"
+        android:textColor="@color/white"
+        android:textSize="30sp" />
+
+
+
+</LinearLayout>
